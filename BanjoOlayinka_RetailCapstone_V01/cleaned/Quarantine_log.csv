@@ -1,0 +1,88 @@
+Timestamp,Source Sheet,Order ID,Original Row Data,Exclusion Reason
+2026-10-21 12:40:38,Order_Items,O00500,"{'line_id': 'L001246', 'order_id': 'O00500', 'product_id': 'P075', 'quantity': '3', 'unit_price_eur': 25, 'discount_rate': 0.2}",Invalid Date Format in 'order_date' (not_recorded)
+2026-10-21 12:40:38,Order_Items,O00500,"{'line_id': 'L001247', 'order_id': 'O00500', 'product_id': 'P030', 'quantity': '4', 'unit_price_eur': 115, 'discount_rate': 0.1}",Invalid Date Format in 'order_date' (not_recorded)
+2026-10-21 12:40:38,Order_Items,O00500,"{'line_id': 'L001248', 'order_id': 'O00500', 'product_id': 'P002', 'quantity': '3', 'unit_price_eur': 74, 'discount_rate': 0.05}",Invalid Date Format in 'order_date' (not_recorded)
+2026-10-21 12:40:38,Order_Items,O00501,"{'line_id': 'L001249', 'order_id': 'O00501', 'product_id': 'P035', 'quantity': '2', 'unit_price_eur': 92, 'discount_rate': 0.0}",Invalid Date Format in 'order_date' (not_recorded)
+2026-10-21 12:40:38,Order_Items,O00502,"{'line_id': 'L001250', 'order_id': 'O00502', 'product_id': 'P006', 'quantity': '1', 'unit_price_eur': 22, 'discount_rate': 0.05}",Invalid Date Format in 'order_date' (not_recorded)
+2026-10-21 12:40:38,Order_Items,O00502,"{'line_id': 'L001251', 'order_id': 'O00502', 'product_id': 'P071', 'quantity': '2', 'unit_price_eur': 55, 'discount_rate': 0.05}",Invalid Date Format in 'order_date' (not_recorded)
+2026-10-21 12:40:38,Order_Items,O00502,"{'line_id': 'L001252', 'order_id': 'O00502', 'product_id': 'P046', 'quantity': '1', 'unit_price_eur': 24, 'discount_rate': 0.0}",Invalid Date Format in 'order_date' (not_recorded)
+2026-10-21 12:40:38,Order_Items,O00503,"{'line_id': 'L001253', 'order_id': 'O00503', 'product_id': 'P057', 'quantity': '1', 'unit_price_eur': 16, 'discount_rate': 0.1}",Invalid Date Format in 'order_date' (not_recorded)
+2026-10-21 12:40:38,Order_Items,O00503,"{'line_id': 'L001254', 'order_id': 'O00503', 'product_id': 'P080', 'quantity': '1', 'unit_price_eur': 69, 'discount_rate': 0.1}",Invalid Date Format in 'order_date' (not_recorded)
+2026-10-21 12:40:38,Order_Items,O00600,"{'line_id': 'L001489', 'order_id': 'O00600', 'product_id': 'P068', 'quantity': '0', 'unit_price_eur': 52, 'discount_rate': 0.2}",Invalid Quantity in 'quantity' (0)
+2026-10-21 12:40:38,Order_Items,O00600,"{'line_id': 'L001490', 'order_id': 'O00600', 'product_id': 'P064', 'quantity': '3', 'unit_price_eur': 47, 'discount_rate': 0.0}",Invalid Quantity in 'quantity' (0)
+2026-10-21 12:40:38,Order_Items,O00601,"{'line_id': 'L001491', 'order_id': 'O00601', 'product_id': 'P070', 'quantity': '0', 'unit_price_eur': 24, 'discount_rate': 0.2}",Invalid Quantity in 'quantity' (0)
+2026-10-21 12:40:38,Order_Items,O00601,"{'line_id': 'L001492', 'order_id': 'O00601', 'product_id': 'P004', 'quantity': '3', 'unit_price_eur': 59, 'discount_rate': 0.0}",Invalid Quantity in 'quantity' (0)
+2026-10-21 12:40:38,Order_Items,O00601,"{'line_id': 'L001493', 'order_id': 'O00601', 'product_id': 'P019', 'quantity': '1', 'unit_price_eur': 37, 'discount_rate': 0.15}",Invalid Quantity in 'quantity' (0)
+2026-10-21 12:40:38,Order_Items,O00601,"{'line_id': 'L001494', 'order_id': 'O00601', 'product_id': 'P077', 'quantity': '2', 'unit_price_eur': 87, 'discount_rate': 0.0}",Invalid Quantity in 'quantity' (0)
+2026-10-21 12:40:38,Order_Items,O00602,"{'line_id': 'L001495', 'order_id': 'O00602', 'product_id': 'P080', 'quantity': '0', 'unit_price_eur': 69, 'discount_rate': 0.1}",Invalid Quantity in 'quantity' (0)
+2026-10-21 12:40:38,Order_Items,O00602,"{'line_id': 'L001496', 'order_id': 'O00602', 'product_id': 'P075', 'quantity': '4', 'unit_price_eur': 25, 'discount_rate': 0.0}",Invalid Quantity in 'quantity' (0)
+2026-10-21 12:40:38,Order_Items,O00602,"{'line_id': 'L001497', 'order_id': 'O00602', 'product_id': 'P046', 'quantity': '1', 'unit_price_eur': 24, 'discount_rate': 0.05}",Invalid Quantity in 'quantity' (0)
+2026-10-21 12:40:38,Order_Items,O00602,"{'line_id': 'L001498', 'order_id': 'O00602', 'product_id': 'P010', 'quantity': '2', 'unit_price_eur': 35, 'discount_rate': 0.15}",Invalid Quantity in 'quantity' (0)
+2026-10-21 12:40:38,Order_Items,O00603,"{'line_id': 'L001499', 'order_id': 'O00603', 'product_id': 'P003', 'quantity': '0', 'unit_price_eur': 44, 'discount_rate': 0.0}",Invalid Quantity in 'quantity' (0)
+2026-10-21 12:40:38,Order_Items,O00610,"{'line_id': 'L001519', 'order_id': 'O00610', 'product_id': 'P023', 'quantity': '3', 'unit_price_eur': -5, 'discount_rate': 0.15}",Invalid Price/Cost in 'unit_price_eur' (-5)
+2026-10-21 12:40:38,Order_Items,O00610,"{'line_id': 'L001520', 'order_id': 'O00610', 'product_id': 'P044', 'quantity': '1', 'unit_price_eur': 28, 'discount_rate': 0.15}",Invalid Price/Cost in 'unit_price_eur' (-5)
+2026-10-21 12:40:38,Order_Items,O00611,"{'line_id': 'L001521', 'order_id': 'O00611', 'product_id': 'P064', 'quantity': '3', 'unit_price_eur': -5, 'discount_rate': 0.0}",Invalid Price/Cost in 'unit_price_eur' (-5)
+2026-10-21 12:40:38,Order_Items,O00611,"{'line_id': 'L001522', 'order_id': 'O00611', 'product_id': 'P005', 'quantity': '1', 'unit_price_eur': 81, 'discount_rate': 0.05}",Invalid Price/Cost in 'unit_price_eur' (-5)
+2026-10-21 12:40:38,Order_Items,O00611,"{'line_id': 'L001523', 'order_id': 'O00611', 'product_id': 'P069', 'quantity': '1', 'unit_price_eur': 36, 'discount_rate': 0.15}",Invalid Price/Cost in 'unit_price_eur' (-5)
+2026-10-21 12:40:38,Order_Items,O00612,"{'line_id': 'L001524', 'order_id': 'O00612', 'product_id': 'P012', 'quantity': '1', 'unit_price_eur': -5, 'discount_rate': 0.1}",Invalid Price/Cost in 'unit_price_eur' (-5)
+2026-10-21 12:40:38,Order_Items,O00613,"{'line_id': 'L001525', 'order_id': 'O00613', 'product_id': 'P068', 'quantity': '2', 'unit_price_eur': -5, 'discount_rate': 0.0}",Invalid Price/Cost in 'unit_price_eur' (-5)
+2026-10-21 12:40:38,Order_Items,O00613,"{'line_id': 'L001526', 'order_id': 'O00613', 'product_id': 'P043', 'quantity': '1', 'unit_price_eur': 12, 'discount_rate': 0.05}",Invalid Price/Cost in 'unit_price_eur' (-5)
+2026-10-21 12:40:38,Order_Items,O00613,"{'line_id': 'L001527', 'order_id': 'O00613', 'product_id': 'P044', 'quantity': '4', 'unit_price_eur': 28, 'discount_rate': 0.0}",Invalid Price/Cost in 'unit_price_eur' (-5)
+2026-10-21 12:40:38,Order_Items,O00613,"{'line_id': 'L001528', 'order_id': 'O00613', 'product_id': 'P010', 'quantity': '3', 'unit_price_eur': 35, 'discount_rate': 0.15}",Invalid Price/Cost in 'unit_price_eur' (-5)
+2026-10-21 12:40:38,Order_Items,O00620,"{'line_id': 'L001545', 'order_id': 'O00620', 'product_id': 'P040', 'quantity': '3', 'unit_price_eur': 84, 'discount_rate': 1.25}",Invalid Discount Rate in 'discount_rate' (1.25)
+2026-10-21 12:40:38,Order_Items,O00620,"{'line_id': 'L001546', 'order_id': 'O00620', 'product_id': 'P023', 'quantity': '4', 'unit_price_eur': 220, 'discount_rate': 0.05}",Invalid Discount Rate in 'discount_rate' (1.25)
+2026-10-21 12:40:38,Order_Items,O00620,"{'line_id': 'L001547', 'order_id': 'O00620', 'product_id': 'P062', 'quantity': '1', 'unit_price_eur': 84, 'discount_rate': 0.0}",Invalid Discount Rate in 'discount_rate' (1.25)
+2026-10-21 12:40:38,Order_Items,O00620,"{'line_id': 'L001548', 'order_id': 'O00620', 'product_id': 'P031', 'quantity': '3', 'unit_price_eur': 182, 'discount_rate': 0.0}",Invalid Discount Rate in 'discount_rate' (1.25)
+2026-10-21 12:40:38,Order_Items,O00621,"{'line_id': 'L001549', 'order_id': 'O00621', 'product_id': 'P053', 'quantity': '2', 'unit_price_eur': 25, 'discount_rate': 1.25}",Invalid Discount Rate in 'discount_rate' (1.25)
+2026-10-21 12:40:38,Order_Items,O00621,"{'line_id': 'L001550', 'order_id': 'O00621', 'product_id': 'P007', 'quantity': '5', 'unit_price_eur': 97, 'discount_rate': 0.1}",Invalid Discount Rate in 'discount_rate' (1.25)
+2026-10-21 12:40:38,Order_Items,O00622,"{'line_id': 'L001551', 'order_id': 'O00622', 'product_id': 'P008', 'quantity': '3', 'unit_price_eur': 58, 'discount_rate': 1.25}",Invalid Discount Rate in 'discount_rate' (1.25)
+2026-10-21 12:40:38,Order_Items,O00622,"{'line_id': 'L001552', 'order_id': 'O00622', 'product_id': 'P035', 'quantity': '1', 'unit_price_eur': 92, 'discount_rate': 0.2}",Invalid Discount Rate in 'discount_rate' (1.25)
+2026-10-21 12:40:38,Order_Items,O00622,"{'line_id': 'L001553', 'order_id': 'O00622', 'product_id': 'P060', 'quantity': '1', 'unit_price_eur': 16, 'discount_rate': 0.15}",Invalid Discount Rate in 'discount_rate' (1.25)
+2026-10-21 12:40:38,Order_Items,O00622,"{'line_id': 'L001554', 'order_id': 'O00622', 'product_id': 'P027', 'quantity': '4', 'unit_price_eur': 70, 'discount_rate': 0.0}",Invalid Discount Rate in 'discount_rate' (1.25)
+2026-10-21 12:40:38,Order_Items,O00623,"{'line_id': 'L001555', 'order_id': 'O00623', 'product_id': 'P077', 'quantity': '5', 'unit_price_eur': 87, 'discount_rate': 1.25}",Invalid Discount Rate in 'discount_rate' (1.25)
+2026-10-21 12:40:38,Order_Items,O00623,"{'line_id': 'L001556', 'order_id': 'O00623', 'product_id': 'P033', 'quantity': '6', 'unit_price_eur': 113, 'discount_rate': 0.0}",Invalid Discount Rate in 'discount_rate' (1.25)
+2026-10-21 12:40:38,Orders,O00500,"{'order_id': 'O00500', 'order_date': 'not_recorded', 'customer_id': 'C0623', 'channel': 'Online', 'order_status': 'Completed'}",Invalid Date Format in 'order_date' (not_recorded)
+2026-10-21 12:40:38,Orders,O00501,"{'order_id': 'O00501', 'order_date': 'not_recorded', 'customer_id': 'C0650', 'channel': 'Online', 'order_status': 'Returned'}",Invalid Date Format in 'order_date' (not_recorded)
+2026-10-21 12:40:38,Orders,O00502,"{'order_id': 'O00502', 'order_date': 'not_recorded', 'customer_id': 'C0801', 'channel': 'Online', 'order_status': 'Completed'}",Invalid Date Format in 'order_date' (not_recorded)
+2026-10-21 12:40:38,Orders,O00503,"{'order_id': 'O00503', 'order_date': 'not_recorded', 'customer_id': 'C0601', 'channel': 'Store', 'order_status': 'Completed'}",Invalid Date Format in 'order_date' (not_recorded)
+2026-10-21 12:40:38,Orders,O00600,"{'order_id': 'O00600', 'order_date': '2024-03-04', 'customer_id': 'C0925', 'channel': 'Online', 'order_status': 'Completed'}",Invalid Quantity in 'quantity' (0)
+2026-10-21 12:40:38,Orders,O00601,"{'order_id': 'O00601', 'order_date': '2024-03-04', 'customer_id': 'C0653', 'channel': 'Online', 'order_status': 'Completed'}",Invalid Quantity in 'quantity' (0)
+2026-10-21 12:40:38,Orders,O00602,"{'order_id': 'O00602', 'order_date': '2024-03-04', 'customer_id': 'C0443', 'channel': 'Online', 'order_status': 'Completed'}",Invalid Quantity in 'quantity' (0)
+2026-10-21 12:40:38,Orders,O00603,"{'order_id': 'O00603', 'order_date': '2024-03-04', 'customer_id': 'C0987', 'channel': 'Online', 'order_status': 'Completed'}",Invalid Quantity in 'quantity' (0)
+2026-10-21 12:40:38,Orders,O00610,"{'order_id': 'O00610', 'order_date': '2024-03-05', 'customer_id': 'C0119', 'channel': 'Online', 'order_status': 'Completed'}",Invalid Price/Cost in 'unit_price_eur' (-5)
+2026-10-21 12:40:38,Orders,O00611,"{'order_id': 'O00611', 'order_date': '2024-03-05', 'customer_id': 'C0831', 'channel': 'Online', 'order_status': 'Completed'}",Invalid Price/Cost in 'unit_price_eur' (-5)
+2026-10-21 12:40:38,Orders,O00612,"{'order_id': 'O00612', 'order_date': '2024-03-05', 'customer_id': 'C0239', 'channel': 'Online', 'order_status': 'Completed'}",Invalid Price/Cost in 'unit_price_eur' (-5)
+2026-10-21 12:40:38,Orders,O00613,"{'order_id': 'O00613', 'order_date': '2024-03-05', 'customer_id': 'C0483', 'channel': 'Online', 'order_status': 'Completed'}",Invalid Price/Cost in 'unit_price_eur' (-5)
+2026-10-21 12:40:38,Orders,O00620,"{'order_id': 'O00620', 'order_date': '2024-03-06', 'customer_id': 'C0257', 'channel': 'Online', 'order_status': 'Completed'}",Invalid Discount Rate in 'discount_rate' (1.25)
+2026-10-21 12:40:38,Orders,O00621,"{'order_id': 'O00621', 'order_date': '2024-03-06', 'customer_id': 'C1017', 'channel': 'Store', 'order_status': 'Returned'}",Invalid Discount Rate in 'discount_rate' (1.25)
+2026-10-21 12:40:38,Orders,O00622,"{'order_id': 'O00622', 'order_date': '2024-03-06', 'customer_id': 'C0474', 'channel': 'Store', 'order_status': 'Completed'}",Invalid Discount Rate in 'discount_rate' (1.25)
+2026-10-21 12:40:38,Orders,O00623,"{'order_id': 'O00623', 'order_date': '2024-03-06', 'customer_id': 'C0223', 'channel': 'Online', 'order_status': 'Completed'}",Invalid Discount Rate in 'discount_rate' (1.25)
+2026-10-22 08:13:26,Order_Items,O00630,"{'line_id': 'L001572', 'order_id': 'O00630', 'product_id': 'P060', 'quantity': '?', 'unit_price_eur': 16, 'discount_rate': 0.1}",Invalid Quantity Detected (nan)
+2026-10-22 08:13:26,Order_Items,O00630,"{'line_id': 'L001573', 'order_id': 'O00630', 'product_id': 'P075', 'quantity': '3', 'unit_price_eur': 25, 'discount_rate': 0.05}",Invalid Quantity Detected (nan)
+2026-10-22 08:13:26,Order_Items,O00630,"{'line_id': 'L001574', 'order_id': 'O00630', 'product_id': 'P005', 'quantity': '6', 'unit_price_eur': 81, 'discount_rate': 0.2}",Invalid Quantity Detected (nan)
+2026-10-22 08:13:26,Order_Items,O00630,"{'line_id': 'L001575', 'order_id': 'O00630', 'product_id': 'P001', 'quantity': '3', 'unit_price_eur': 88, 'discount_rate': 0.0}",Invalid Quantity Detected (nan)
+2026-10-22 08:13:26,Order_Items,O00631,"{'line_id': 'L001576', 'order_id': 'O00631', 'product_id': 'P009', 'quantity': '?', 'unit_price_eur': 77, 'discount_rate': 0.0}",Invalid Quantity Detected (nan)
+2026-10-22 08:13:26,Order_Items,O00632,"{'line_id': 'L001577', 'order_id': 'O00632', 'product_id': 'P035', 'quantity': '?', 'unit_price_eur': 92, 'discount_rate': 0.2}",Invalid Quantity Detected (nan)
+2026-10-22 08:13:26,Order_Items,O00632,"{'line_id': 'L001578', 'order_id': 'O00632', 'product_id': 'P070', 'quantity': '2', 'unit_price_eur': 24, 'discount_rate': 0.05}",Invalid Quantity Detected (nan)
+2026-10-22 08:13:26,Order_Items,O00632,"{'line_id': 'L001579', 'order_id': 'O00632', 'product_id': 'P030', 'quantity': '4', 'unit_price_eur': 115, 'discount_rate': 0.0}",Invalid Quantity Detected (nan)
+2026-10-22 08:13:26,Order_Items,O00633,"{'line_id': 'L001580', 'order_id': 'O00633', 'product_id': 'P049', 'quantity': '?', 'unit_price_eur': 26, 'discount_rate': 0.05}",Invalid Quantity Detected (nan)
+2026-10-22 08:13:26,Order_Items,O00633,"{'line_id': 'L001581', 'order_id': 'O00633', 'product_id': 'P040', 'quantity': '4', 'unit_price_eur': 84, 'discount_rate': 0.2}",Invalid Quantity Detected (nan)
+2026-10-22 08:13:26,Orders,O00630,"{'order_id': 'O00630', 'order_date': '2024-03-07', 'customer_id': 'C0805', 'channel': 'Online', 'order_status': 'Completed'}",Invalid Quantity Detected (nan)
+2026-10-22 08:13:26,Orders,O00631,"{'order_id': 'O00631', 'order_date': '2024-03-07', 'customer_id': 'C0795', 'channel': 'Store', 'order_status': 'Completed'}",Invalid Quantity Detected (nan)
+2026-10-22 08:13:26,Orders,O00632,"{'order_id': 'O00632', 'order_date': '2024-03-07', 'customer_id': 'C0678', 'channel': 'Online', 'order_status': 'Completed'}",Invalid Quantity Detected (nan)
+2026-10-22 08:13:26,Orders,O00633,"{'order_id': 'O00633', 'order_date': '2024-03-07', 'customer_id': 'C0601', 'channel': 'Online', 'order_status': 'Completed'}",Invalid Quantity Detected (nan)
+2026-10-25 16:59:31,Order_Items,O00700,"product_id: P999, quantity: 2",Orphan Record - Product ID P999 missing from master product catalog
+2026-10-25 16:59:31,Order_Items,O00701,"product_id: P999, quantity: 2",Orphan Record - Product ID P999 missing from master product catalog
+2026-10-25 16:59:31,Order_Items,O00702,"product_id: P999, quantity: 5",Orphan Record - Product ID P999 missing from master product catalog
+2026-10-25 16:59:31,Order_Items,O00703,"product_id: P999, quantity: 1",Orphan Record - Product ID P999 missing from master product catalog
+2026-10-25 16:59:31,Order_Items,O00704,"product_id: P999, quantity: 3",Orphan Record - Product ID P999 missing from master product catalog
+2026-10-25 16:59:31,Order_Items,O00705,"product_id: P999, quantity: 5",Orphan Record - Product ID P999 missing from master product catalog
+2026-10-25 16:59:31,Order_Items,O00706,"product_id: P999, quantity: 3",Orphan Record - Product ID P999 missing from master product catalog
+2026-10-25 16:59:31,Order_Items,O00707,"product_id: P999, quantity: 1",Orphan Record - Product ID P999 missing from master product catalog
+2026-10-25 16:59:31,Order_Items,O00708,"product_id: P999, quantity: 2",Orphan Record - Product ID P999 missing from master product catalog
+2026-10-25 16:59:31,Order_Items,O00709,"product_id: P999, quantity: 4",Orphan Record - Product ID P999 missing from master product catalog
+2026-10-25 16:59:31,Order_Items,O00710,"product_id: P999, quantity: 3",Orphan Record - Product ID P999 missing from master product catalog
+2026-10-25 16:59:31,Order_Items,O00711,"product_id: P999, quantity: 3",Orphan Record - Product ID P999 missing from master product catalog
+2026-10-25 16:59:31,Order_Items,O00712,"product_id: P999, quantity: 1",Orphan Record - Product ID P999 missing from master product catalog
+2026-10-25 16:59:31,Order_Items,O00713,"product_id: P999, quantity: 2",Orphan Record - Product ID P999 missing from master product catalog
+2026-10-25 16:59:31,Order_Items,O00714,"product_id: P999, quantity: 2",Orphan Record - Product ID P999 missing from master product catalog
